@@ -8,6 +8,10 @@
 
 [文章与思考](https://aymanajal.github.io/blog/) · [联系邮箱](mailto:wangyimin1021@gmail.com)
 
+[![最近同步心率](https://raw.githubusercontent.com/aymanajal/iBeats/main/files/heart.svg)](https://github.com/aymanajal/iBeats)
+
+<sub>❤️ 最近同步心率 · Apple Watch → iPhone 快捷指令 → GitHub Actions</sub>
+
 </div>
 
 ## 关于我
