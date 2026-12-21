@@ -96,6 +96,7 @@
 | [影像后端补丁更新工具](https://github.com/aymanajal/datafly-patch-tool) | 将 JAR 补丁上传、校验、备份、替换、重启和回退整合到网页。 |
 | [NMC nPart 运维 Skill](https://github.com/aymanajal/yonyou-nmc-ops-skill) | 用友 NMC nPart 服务启停、重启与状态巡检。 |
 | [间歇性 TCP 超时排查案例](https://github.com/aymanajal/gateway-tcp-timeout-case-study) | 脱敏记录双端抓包、旧连接状态复现、空闲回收补丁与后续验证；保留已证实结论和未关闭问题的边界。 |
+| BIP 配置导出与离线凭证查询 Skills（[配置导出](https://github.com/aymanajal/codex-skills/tree/main/bip-config-export) · [凭证查询](https://github.com/aymanajal/codex-skills/tree/main/bip-voucher-lookup)） | **配置只读导出与差异对比**：覆盖转换模板、分类定义与对照表、凭证模板、费用申请控制规则，按业务键比较差异并追溯配置公式。**离线凭证查询**：按目标科目反查可用单据和字段选值、按交易类型正查，支持父类型模板继承并生成业务版模板说明。使用 Python、JDBC 与 SQLite，已完成本机只读验证、离线查询和配置追溯。公开仓库仅含源码、只读 SQL 和教程，不含数据库连接、快照、CSV 或业务数据；查询结论仍需在正式环境通过实际凭证验证。 |
 
 **AI 辅助需求实现与工作方式的探索**
 
